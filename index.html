@@ -202,7 +202,7 @@
     }
     .footer-inner {
       max-width: 1200px; margin: 0 auto;
-      display: grid; grid-template-columns: 2fr 1fr 1fr;
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
       gap: 3rem;
     }
     .footer-brand .footer-name {
@@ -220,6 +220,14 @@
       font-size: 0.92rem; color: var(--text-dim); line-height: 1.9;
       font-family: var(--font-display);
     }
+    .footer-social { display: flex; gap: 0.6rem; margin-top: 1.4rem; }
+    .footer-social a {
+      width: 40px; height: 40px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold-dark); border: 1px solid var(--border);
+      background: var(--bg-card); transition: var(--transition);
+    }
+    .footer-social a:hover { background: var(--gold); border-color: var(--gold); color: var(--bg); transform: translateY(-2px); }
     .footer-name i {
   font-size: 0.65em;
   position: relative;
@@ -334,6 +342,9 @@
       <div class="footer-name">বুনন <i>শান্তিনিকেতন</i></div>
       <div class="footer-motto">যতনে শাড়ি যতনে নারী</div>
       <p>A singular collection of handwoven textiles — born from the skill and devotion of rural women artisans. In every thread, a story is woven.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/bunonsantiniketan/" target="_blank" rel="noopener" class="" aria-label="Bunon on Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46H16.6V4.46A21 21 0 0 0 14.3 4.3c-2.28 0-3.8 1.39-3.8 3.94v2.26H8v3h2.5V21h3z"/></svg></a><a href="https://www.instagram.com/bunonsantiniketan/" target="_blank" rel="noopener" class="" aria-label="Bunon on Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a>
+      </div>
     </div>
     <div class="footer-col">
       <h4>Navigate</h4>
@@ -342,6 +353,13 @@
         <li><a href="#collection">Collection</a></li>
         <li><a href="#weavers"><i>Karigar</i></a></li>
         <li><a href="#testimonials">Testimonials</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Follow Us</h4>
+      <ul>
+        <li><a href="https://www.facebook.com/bunonsantiniketan/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/bunonsantiniketan/" target="_blank" rel="noopener">Instagram</a></li>
       </ul>
     </div>
     <div class="footer-col">
