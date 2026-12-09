@@ -1,5 +1,5 @@
 <!-- ══════════════════════════════════════════════════════════════════
-     BUNAN — TESTIMONIALS MODULE  (testimonials.html)
+     BUNON — TESTIMONIALS MODULE  (testimonials.html)
      HTML FRAGMENT — loaded via fetch() into index.html as innerHTML.
      No <html>, <head>, <body>. Inherits CSS vars + fonts from parent.
      Reads 'testimonials' collection from window.__db (Firebase Firestore).
@@ -23,7 +23,7 @@
       repeating-linear-gradient(
         -45deg,
         transparent 0px, transparent 28px,
-        rgba(139,105,20,0.018) 28px, rgba(139,105,20,0.018) 30px
+        rgba(156,61,10,0.018) 28px, rgba(156,61,10,0.018) 30px
       );
     pointer-events: none;
   }
@@ -71,7 +71,7 @@
   .test-header-rule::after {
     content: '';
     width: 60px; height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(139,105,20,0.35));
+    background: linear-gradient(90deg, transparent, rgba(156,61,10,0.35));
   }
   .test-header-rule::after { transform: scaleX(-1); }
   .test-header-diamond {
@@ -138,7 +138,7 @@
   }
   .test-bar-track {
     flex: 1; height: 3px;
-    background: rgba(139,105,20,0.1);
+    background: rgba(156,61,10,0.1);
     overflow: hidden;
     position: relative;
   }
@@ -175,7 +175,7 @@
   }
   .test-aside-divider {
     width: 24px; height: 1px;
-    background: rgba(139,105,20,0.25);
+    background: rgba(156,61,10,0.25);
   }
 
   /* ─── FEATURED QUOTE ───────────────────────────────────────── */
@@ -192,7 +192,7 @@
     content: '\201C';
     font-family: var(--font-heading);
     font-size: 12rem; line-height: 0.7;
-    color: rgba(139,105,20,0.06);
+    color: rgba(156,61,10,0.06);
     position: absolute; top: -0.5rem; left: 50%;
     transform: translateX(-50%);
     pointer-events: none; user-select: none;
@@ -208,13 +208,13 @@
   .test-featured-rule::after {
     content: '';
     flex: 1; height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(139,105,20,0.2));
+    background: linear-gradient(90deg, transparent, rgba(156,61,10,0.2));
   }
   .test-featured-rule::after { transform: scaleX(-1); }
   .test-featured-rule-label {
     font-family: var(--font-deco);
     font-size: 0.5rem; letter-spacing: 0.3em; text-transform: uppercase;
-    color: rgba(139,105,20,0.45);
+    color: rgba(156,61,10,0.45);
   }
 
   .test-featured-text {
@@ -249,7 +249,7 @@
   .fq-product {
     font-family: var(--font-deco);
     font-size: 0.42rem; letter-spacing: 0.14em; text-transform: uppercase;
-    color: var(--gold); border: 1px solid rgba(139,105,20,0.22);
+    color: var(--gold); border: 1px solid rgba(156,61,10,0.22);
     padding: 0.2rem 0.65rem; display: inline-block; margin-top: 0.55rem;
   }
 
@@ -315,7 +315,7 @@
   .test-card::after {
     content: '';
     position: absolute; top: 0; left: 0; right: 0; height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(139,105,20,0.3), transparent);
+    background: linear-gradient(90deg, transparent, rgba(156,61,10,0.3), transparent);
     opacity: 0;
     transition: opacity 0.35s ease;
   }
@@ -327,10 +327,10 @@
   }
   .test-card:hover {
     background: var(--bg);
-    border-color: rgba(139,105,20,0.22);
+    border-color: rgba(156,61,10,0.22);
     box-shadow:
       0 12px 40px rgba(44,26,14,0.12),
-      0 2px 8px rgba(139,105,20,0.08);
+      0 2px 8px rgba(156,61,10,0.08);
     transform: translateY(-4px) !important;
   }
   .test-card:hover::before,
@@ -340,7 +340,7 @@
   .test-card.test-span2 {
     grid-column: span 2;
     background: linear-gradient(135deg, var(--bg) 0%, var(--bg-card) 100%);
-    border-color: rgba(139,105,20,0.18);
+    border-color: rgba(156,61,10,0.18);
   }
 
   /* Stars */
@@ -349,15 +349,15 @@
     letter-spacing: 0.14em; margin-bottom: 1rem;
     display: flex; align-items: center; gap: 1px;
   }
-  .test-star-empty { color: rgba(139,105,20,0.18); }
+  .test-star-empty { color: rgba(156,61,10,0.18); }
 
   /* Product tag */
   .test-product {
     position: absolute; top: 1.6rem; right: 1.6rem;
     font-family: var(--font-deco);
     font-size: 0.42rem; letter-spacing: 0.14em; text-transform: uppercase;
-    color: var(--gold); border: 1px solid rgba(139,105,20,0.2);
-    padding: 0.2rem 0.6rem; background: rgba(139,105,20,0.04);
+    color: var(--gold); border: 1px solid rgba(156,61,10,0.2);
+    padding: 0.2rem 0.6rem; background: rgba(156,61,10,0.04);
     max-width: 130px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   }
 
@@ -387,7 +387,7 @@
   .test-author-row {
     display: flex; align-items: center; gap: 1rem;
     padding-top: 1.2rem;
-    border-top: 1px solid rgba(139,105,20,0.08);
+    border-top: 1px solid rgba(156,61,10,0.08);
     margin-top: auto;
   }
   .test-avatar {
@@ -395,7 +395,7 @@
     border: 1px solid var(--border);
     overflow: hidden;
     display: flex; align-items: center; justify-content: center;
-    background: linear-gradient(135deg, rgba(139,105,20,0.1), var(--bg-dark));
+    background: linear-gradient(135deg, rgba(156,61,10,0.1), var(--bg-dark));
     border-radius: 50%;
   }
   .test-avatar img { width: 100%; height: 100%; object-fit: cover; }
@@ -417,7 +417,7 @@
     font-family: var(--font-deco);
     font-size: 0.4rem; letter-spacing: 0.1em; text-transform: uppercase;
     color: var(--gold-dark); margin-top: 0.25rem;
-    background: rgba(139,105,20,0.06);
+    background: rgba(156,61,10,0.06);
     padding: 0.18rem 0.5rem;
   }
   .test-verified svg { width: 9px; height: 9px; }
@@ -431,7 +431,7 @@
     background:
       repeating-linear-gradient(
         -55deg,
-        rgba(139,105,20,0.025) 0px, rgba(139,105,20,0.025) 1px,
+        rgba(156,61,10,0.025) 0px, rgba(156,61,10,0.025) 1px,
         transparent 1px, transparent 14px
       ),
       var(--bg-card);
@@ -445,7 +445,7 @@
   .test-cta::after {
     content: '';
     position: absolute; bottom: 0; left: 20%; right: 20%; height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(139,105,20,0.2), transparent);
+    background: linear-gradient(90deg, transparent, rgba(156,61,10,0.2), transparent);
   }
   .test-cta h3 {
     font-family: var(--font-heading);
@@ -483,7 +483,7 @@
   }
   .btn-cta-primary:hover {
     background: var(--gold); border-color: var(--gold);
-    transform: translateY(-2px); box-shadow: 0 6px 24px rgba(139,105,20,0.25);
+    transform: translateY(-2px); box-shadow: 0 6px 24px rgba(156,61,10,0.25);
   }
   .btn-cta-primary:hover::before { left: 100%; }
   .btn-wa-main {
@@ -504,7 +504,7 @@
 
   /* ─── SKELETON ─────────────────────────────────────────────── */
   .test-skel {
-    background: linear-gradient(90deg, var(--bg-dark) 25%, rgba(139,105,20,0.04) 50%, var(--bg-dark) 75%);
+    background: linear-gradient(90deg, var(--bg-dark) 25%, rgba(156,61,10,0.04) 50%, var(--bg-dark) 75%);
     background-size: 200% 100%;
     animation: testShimmer 1.6s infinite;
     border-radius: 1px;
@@ -584,7 +584,7 @@
     <div class="test-card test-in" style="pointer-events:none">
       <div class="test-skel" style="height:0.75rem;width:38%;margin-bottom:1rem;"></div>
       <div class="test-skel" style="height:5rem;margin-bottom:1.6rem;"></div>
-      <div style="display:flex;gap:1rem;align-items:center;padding-top:1.2rem;border-top:1px solid rgba(139,105,20,0.08);">
+      <div style="display:flex;gap:1rem;align-items:center;padding-top:1.2rem;border-top:1px solid rgba(156,61,10,0.08);">
         <div class="test-skel" style="width:42px;height:42px;flex-shrink:0;border-radius:50%;"></div>
         <div style="flex:1"><div class="test-skel" style="height:0.85rem;width:60%;margin-bottom:0.4rem;"></div><div class="test-skel" style="height:0.65rem;width:40%;"></div></div>
       </div>
@@ -592,7 +592,7 @@
     <div class="test-card test-in" style="pointer-events:none">
       <div class="test-skel" style="height:0.75rem;width:38%;margin-bottom:1rem;"></div>
       <div class="test-skel" style="height:5rem;margin-bottom:1.6rem;"></div>
-      <div style="display:flex;gap:1rem;align-items:center;padding-top:1.2rem;border-top:1px solid rgba(139,105,20,0.08);">
+      <div style="display:flex;gap:1rem;align-items:center;padding-top:1.2rem;border-top:1px solid rgba(156,61,10,0.08);">
         <div class="test-skel" style="width:42px;height:42px;flex-shrink:0;border-radius:50%;"></div>
         <div style="flex:1"><div class="test-skel" style="height:0.85rem;width:55%;margin-bottom:0.4rem;"></div><div class="test-skel" style="height:0.65rem;width:36%;"></div></div>
       </div>
@@ -600,7 +600,7 @@
     <div class="test-card test-in" style="pointer-events:none">
       <div class="test-skel" style="height:0.75rem;width:38%;margin-bottom:1rem;"></div>
       <div class="test-skel" style="height:5rem;margin-bottom:1.6rem;"></div>
-      <div style="display:flex;gap:1rem;align-items:center;padding-top:1.2rem;border-top:1px solid rgba(139,105,20,0.08);">
+      <div style="display:flex;gap:1rem;align-items:center;padding-top:1.2rem;border-top:1px solid rgba(156,61,10,0.08);">
         <div class="test-skel" style="width:42px;height:42px;flex-shrink:0;border-radius:50%;"></div>
         <div style="flex:1"><div class="test-skel" style="height:0.85rem;width:62%;margin-bottom:0.4rem;"></div><div class="test-skel" style="height:0.65rem;width:42%;"></div></div>
       </div>
