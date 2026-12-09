@@ -1,5 +1,5 @@
 <!-- ══════════════════════════════════════════════════════════════════
-     BUNAN — HERO MODULE  (hero.html)
+     BUNON — HERO MODULE  (hero.html)
      Full-screen hero + Inspiration Story
      ══════════════════════════════════════════════════════════════════ -->
 <style>
@@ -19,15 +19,15 @@
     background:
       repeating-linear-gradient(
         0deg,
-        rgba(139,105,20,0.05) 0px, rgba(139,105,20,0.05) 1px,
+        rgba(156,61,10,0.05) 0px, rgba(156,61,10,0.05) 1px,
         transparent 1px, transparent 48px
       ),
       repeating-linear-gradient(
         90deg,
-        rgba(139,105,20,0.05) 0px, rgba(139,105,20,0.05) 1px,
+        rgba(156,61,10,0.05) 0px, rgba(156,61,10,0.05) 1px,
         transparent 1px, transparent 48px
       ),
-      radial-gradient(ellipse 70% 55% at 55% 50%, rgba(139,105,20,0.06) 0%, transparent 70%),
+      radial-gradient(ellipse 70% 55% at 55% 50%, rgba(156,61,10,0.06) 0%, transparent 70%),
       linear-gradient(160deg, #F5EFE4 0%, #FAF6F0 40%, #F2EAE0 100%);
     animation: weaveShift 25s ease-in-out infinite alternate;
   }
@@ -43,7 +43,7 @@
       repeating-linear-gradient(
         -45deg,
         transparent 0px, transparent 22px,
-        rgba(139,105,20,0.025) 22px, rgba(139,105,20,0.025) 24px
+        rgba(156,61,10,0.025) 22px, rgba(156,61,10,0.025) 24px
       );
     pointer-events: none;
   }
@@ -75,7 +75,7 @@
     font-weight: 300;
     color: var(--gold-dark);
     text-shadow:
-      0 0 60px rgba(139,105,20,0.18),
+      0 0 60px rgba(156,61,10,0.18),
       0 2px 8px rgba(44,26,14,0.1);
     line-height: 1;
     letter-spacing: 0.04em;
@@ -138,7 +138,7 @@
     padding: 0.9rem 2.4rem;
     text-decoration: none;
     border: none; cursor: pointer;
-    box-shadow: 0 4px 20px rgba(139,105,20,0.25), inset 0 1px 0 rgba(255,255,255,0.15);
+    box-shadow: 0 4px 20px rgba(156,61,10,0.25), inset 0 1px 0 rgba(255,255,255,0.15);
     transition: all 0.35s ease;
     position: relative; overflow: hidden;
   }
@@ -148,7 +148,7 @@
     background: linear-gradient(90deg, transparent, rgba(255,255,255,0.12), transparent);
     transition: left 0.5s ease;
   }
-  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(139,105,20,0.35); }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(156,61,10,0.35); }
   .btn-primary:hover::before { left: 100%; }
 
   .btn-ghost {
@@ -158,12 +158,12 @@
     background: transparent;
     padding: 0.9rem 2.4rem;
     text-decoration: none;
-    border: 1px solid rgba(139,105,20,0.4);
+    border: 1px solid rgba(156,61,10,0.4);
     cursor: pointer;
     transition: all 0.35s ease;
   }
   .btn-ghost:hover {
-    background: rgba(139,105,20,0.06);
+    background: rgba(156,61,10,0.06);
     border-color: var(--gold);
     transform: translateY(-2px);
   }
@@ -197,7 +197,7 @@
   .hero-motif {
     position: absolute;
     width: 200px; height: 200px;
-    border: 1px solid rgba(139,105,20,0.08);
+    border: 1px solid rgba(156,61,10,0.08);
     border-radius: 50%;
     pointer-events: none;
   }
@@ -287,6 +287,7 @@
     grid-template-columns: 1fr 1fr;
     gap: 5rem; align-items: center;
   }
+  .story-grid > * { min-width: 0; } /* let columns shrink on narrow phones */
   .story-visual {
     position: relative;
   }
@@ -297,7 +298,7 @@
     border-radius: 2px;
     box-shadow:
       0 20px 60px rgba(44,26,14,0.18),
-      0 4px 20px rgba(139,105,20,0.12),
+      0 4px 20px rgba(156,61,10,0.12),
       inset 0 0 0 1px rgba(255,255,255,0.08);
   }
   /* Actual photo fills the frame */
@@ -360,7 +361,7 @@
   .story-frame::after {
     content: '';
     position: absolute; top: 0; left: 20%; right: 20%; height: 2px;
-    background: linear-gradient(90deg, transparent, rgba(196,160,60,0.6), transparent);
+    background: linear-gradient(90deg, transparent, rgba(200,105,58,0.6), transparent);
     pointer-events: none;
   }
   .story-badge {
@@ -371,7 +372,7 @@
     display: flex; flex-direction: column;
     align-items: center; justify-content: center;
     border-radius: 50%;
-    box-shadow: 0 8px 30px rgba(139,105,20,0.2);
+    box-shadow: 0 8px 30px rgba(156,61,10,0.2);
   }
   .story-badge-num {
     font-family: var(--font-deco);
@@ -391,7 +392,7 @@
     font-family: var(--font-deco);
     font-size: 0.58rem; letter-spacing: 0.3em; text-transform: uppercase;
     color: var(--gold);
-    border-bottom: 1px solid rgba(139,105,20,0.25);
+    border-bottom: 1px solid rgba(156,61,10,0.25);
     padding-bottom: 0.3rem;
     margin-bottom: 1.5rem;
   }
@@ -413,7 +414,7 @@
     border-left: 2px solid var(--gold-light);
     padding: 1rem 1.5rem;
     margin: 2rem 0;
-    background: rgba(139,105,20,0.04);
+    background: rgba(156,61,10,0.04);
   }
   .story-quote p {
     font-family: var(--font-display);
@@ -519,7 +520,7 @@
     font-family: var(--font-deco);
     font-size: 0.58rem; letter-spacing: 0.3em; text-transform: uppercase;
     color: var(--gold);
-    border-bottom: 1px solid rgba(139,105,20,0.25);
+    border-bottom: 1px solid rgba(156,61,10,0.25);
     padding-bottom: 0.3rem;
     margin-bottom: 1.5rem;
   }
@@ -547,7 +548,7 @@
     position: absolute; top: -2.2rem; left: 0.6rem;
     font-family: var(--font-heading);
     font-size: 5rem; line-height: 1;
-    color: rgba(139,105,20,0.1);
+    color: rgba(156,61,10,0.1);
     pointer-events: none;
   }
   .fn-quote p {
@@ -649,7 +650,7 @@
     .story-badge { display: none; }
     #story, #wearables, .categories-preview, #reflection { padding: 4rem 1.5rem; }
     .hero-cta-group { flex-direction: column; align-items: center; }
-    .story-stats { gap: 1.5rem; }
+    .story-stats { gap: 1.2rem 1.5rem; flex-wrap: wrap; }
     .wearables-grid { grid-template-columns: 1fr; }
     .fn-grid { grid-template-columns: 1fr; gap: 3.5rem; }
     .fn-grid .fn-gallery { order: -1; }
@@ -670,7 +671,7 @@
     <h1 class="hero-title">বুনন</h1> 
        <p style="font-family: var(--font-bengali); font-size: clamp(1rem, 2.5vw, 1.4rem); color: var(--gold-dark); text-align: right; letter-spacing: 0.05em; font-style: italic; margin-top: -1.0rem; margin-right: 5.8rem; opacity: 0; animation: heroFadeIn 1s ease 0.7s forwards;">শান্তিনিকেতন</p>
     <div class="hero-divider">
-  <span class="hero-divider-icon">— Bunan —</span>
+  <span class="hero-divider-icon">— Bunon —</span>
 </div>
 <p style="font-family: var(--font-display); font-size: 0.85rem; letter-spacing: 0.15em; color: var(--gold-dark); font-style: italic; text-align: center; margin-top: -1.6rem; margin-bottom: 0.5rem; opacity: 0; animation: heroFadeIn 1s ease 0.9s forwards;">Shantiniketan</p>
     <p class="hero-motto">যতনে শাড়ি যতনে নারী</p>
